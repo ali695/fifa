@@ -7,16 +7,17 @@ import { matches } from "@/lib/mockData";
 const moods = ["Battle", "Revenge", "Glory", "Underdog", "Final Night"];
 
 export function PosterGenerator() {
-  const [matchId, setMatchId] = useState(matches[0].id);
+  const options = useMemo(() => matches.length ? matches : [{ id: "manual", home: "Team A", away: "Team B", venue: "Venue from provider" }], []);
+  const [matchId, setMatchId] = useState(options[0].id);
   const [fanName, setFanName] = useState("THE PULSE CREW");
   const [mood, setMood] = useState("Glory");
-  const match = useMemo(() => matches.find((item) => item.id === matchId) ?? matches[0], [matchId]);
+  const match = useMemo(() => options.find((item) => item.id === matchId) ?? options[0], [matchId, options]);
 
   return (
     <div className="grid gap-6 lg:grid-cols-[.85fr_1.15fr]">
       <div className="glass rounded-lg p-6">
         <div className="grid gap-4">
-          <label className="grid gap-2 text-sm font-bold text-[#D9DEE8]">Match<select className="Input" value={matchId} onChange={(event) => setMatchId(event.target.value)}>{matches.map((item) => <option key={item.id} value={item.id}>{item.home} vs {item.away}</option>)}</select></label>
+          <label className="grid gap-2 text-sm font-bold text-[#D9DEE8]">Match<select className="Input" value={matchId} onChange={(event) => setMatchId(event.target.value)}>{options.map((item) => <option key={item.id} value={item.id}>{item.home} vs {item.away}</option>)}</select></label>
           <label className="grid gap-2 text-sm font-bold text-[#D9DEE8]">Fan name<input className="Input" value={fanName} onChange={(event) => setFanName(event.target.value.toUpperCase())} /></label>
           <label className="grid gap-2 text-sm font-bold text-[#D9DEE8]">Match mood<select className="Input" value={mood} onChange={(event) => setMood(event.target.value)}>{moods.map((item) => <option key={item}>{item}</option>)}</select></label>
         </div>

@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "World Cup Pulse",
-  description: "Independent football fan platform for live scores, tools and matchday watchalongs.",
+  title: "Sports Pulse Arena",
+  description: "Independent sports fan platform for live scores, tools and matchday watchalongs.",
 };
 
 export default function SystemLayout({ children }: { children: React.ReactNode }) {

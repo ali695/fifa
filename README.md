@@ -1,8 +1,10 @@
-# World Cup Pulse
+# Sports Pulse Arena
 
-Premium independent World Cup 2026 fan platform built with Next.js App Router, TypeScript, Tailwind CSS, Framer Motion and next-intl.
+Premium independent multilingual sports fan platform built with Next.js App Router, TypeScript, Tailwind CSS, Framer Motion and next-intl.
 
-## Setup
+Sports Pulse Arena covers football, cricket, hockey and other major sports with live scores, fixtures, match centers, original editorial, fan tools, watchalongs, OBS overlays, AI commentary-ready architecture, admin controls, SEO routing and monetization-ready sections.
+
+## Run Locally
 
 ```bash
 npm install
@@ -16,58 +18,132 @@ Open `http://localhost:3000/en-us`.
 Create `.env.local`:
 
 ```bash
-API_FOOTBALL_KEY=your_server_side_key
-API_FOOTBALL_HOST=v3.football.api-sports.io
-NEXT_PUBLIC_USE_MOCK_DATA=true
-ADMIN_PASSWORD=change-me
+API_FOOTBALL_KEY=
+API_FOOTBALL_HOST=
+CRICKET_API_KEY=
+HOCKEY_API_KEY=
+SPORTSDB_API_KEY=
+LICENSED_MERCH_API_KEY=
+NEXT_PUBLIC_USE_MOCK_DATA=false
+ADMIN_PASSWORD=
 ```
 
-`API_FOOTBALL_KEY` is only used in backend routes. Do not call API-Football directly from client components.
+API keys are used only in backend routes and provider modules. Never call sports APIs directly from client components.
 
-## API-Football
+## Mock Data
 
-Server routes are already prepared:
+Development mock data appears only when:
 
-- `/api/fixtures`
-- `/api/live-match?matchId=usa-eng-2026`
-- `/api/match-events?matchId=usa-eng-2026`
-- `/api/standings`
-- `/api/teams`
+```bash
+NEXT_PUBLIC_USE_MOCK_DATA=true
+```
 
-Set `NEXT_PUBLIC_USE_MOCK_DATA=false` and add a valid API key/host to connect production data. Add provider-specific league, cup or fixture IDs in `lib/apiFootball.ts` and the route handlers.
+When mock mode is active, public data banners and the admin panel show `Mock data active`. Production should use `NEXT_PUBLIC_USE_MOCK_DATA=false`, which makes pages show professional empty states instead of invented scores, fixtures, teams, venues or events.
 
-## OBS Browser Source
+## Sports APIs
 
-Use these URLs as OBS browser sources:
+Provider abstraction lives in:
 
-- `/overlay`
-- `/overlay/usa-eng-2026`
+```text
+lib/sports/providers/
+```
 
-Recommended size: `1920x1080`. The overlay has transparent-background styling and includes scoreboard, ticker, sponsor placeholder and goal animation preview. Use `/admin` to trigger overlay and voice-line placeholders.
+Current provider modules:
 
-## Languages
+- `footballApiProvider.ts`
+- `cricketApiProvider.ts`
+- `hockeyApiProvider.ts`
+- `basketballProvider.ts`
+- `tennisProvider.ts`
+- `sportsDbAssetProvider.ts`
+- `licensedMerchProvider.ts`
 
-Locales live in `lib/locales.ts` and `messages/*.json`. To add a language:
+Normalize provider responses into the internal `Fixture`, `Team`, `TeamAsset`, `MatchEvent`, `Standing`, `Score`, `Venue`, `Player`, `Lineup` and `MatchStats` shapes before rendering.
 
-1. Add the locale code to `locales`.
-2. Add a native `localeProfiles` entry with headline, SEO title, meta description and CTAs.
+## Add a Sport
+
+1. Add the sport to `lib/sports/types.ts`.
+2. Add config in `lib/sports/index.ts`.
+3. Create a provider module in `lib/sports/providers/`.
+4. Add routes under `app/[locale]/<sport>/`.
+5. Add API routes under `app/api/<sport>/`.
+6. Add SEO, sitemap and navigation links.
+
+## Add a Language
+
+1. Add the locale to `lib/locales.ts`.
+2. Add native emotional copy in `localeProfiles`.
 3. Add `messages/<locale>.json`.
-4. The sitemap and hreflang alternates update automatically.
+4. Hreflang and sitemap alternates are generated from `locales`.
 
-## Blog Posts
+## Add News Articles
 
-Original editorial content is stored in `lib/mockData.ts` as `articles`. Add slug, title, excerpt, category, author, date, read time and body paragraphs. Article routes generate metadata and JSON-LD Article schema.
+Original editorial content currently lives in `lib/mockData.ts` as `articles`. Move this to MDX or a CMS when ready. Do not scrape or rewrite copyrighted sports news.
+
+## Team Assets and Rights
+
+Team assets use this model:
+
+```ts
+type TeamAsset = {
+  teamId: string;
+  sport: "football" | "cricket" | "hockey" | "basketball" | "tennis" | "other";
+  logoUrl?: string;
+  badgeUrl?: string;
+  jerseyImageUrl?: string;
+  jerseySource?: "licensed-feed" | "manual-upload" | "provider" | "fan-concept";
+  assetRightsStatus: "provider-allowed" | "licensed" | "manual-owned" | "unknown" | "fan-concept";
+};
+```
+
+If `assetRightsStatus` is `unknown`, do not show the asset on production public pages. Use a verified provider asset, licensed feed, manual-owned upload, legal flag source or clearly labeled generic fan concept.
+
+## OBS Browser Sources
+
+Recommended size: `1920x1080`.
+
+Routes:
+
+- `/overlay/global`
+- `/overlay/football/[matchId]`
+- `/overlay/cricket/[matchId]`
+- `/overlay/hockey/[matchId]`
+
+Overlay pages do not include normal site header/footer and are built for transparent OBS browser sources.
+
+## Admin Panel
+
+Route:
+
+```text
+/admin
+```
+
+The admin UI includes sport selector, match selector, overlay selector, sport-specific animation triggers, ticker editing, AI voice-line controls, asset-right warnings, mock-data warnings and licensed upload placeholders. Add real authentication before production.
 
 ## Deploy on Vercel
 
 1. Push the repo to GitHub.
 2. Import the project in Vercel.
-3. Add environment variables in Vercel Project Settings.
-4. Keep mock mode on until API-Football IDs are mapped.
-5. Replace `https://worldcuppulse.example.com` in `lib/seo.ts` and `app/sitemap.ts` with your production domain.
+3. Add environment variables.
+4. Set `NEXT_PUBLIC_USE_MOCK_DATA=false`.
+5. Connect provider modules to real APIs.
+6. Replace `https://sportspulsearena.example.com` in `lib/seo.ts` and `app/sitemap.ts` with your production domain.
 
-## Legal and Copyright Safety
+## Production Launch Checklist
 
-World Cup Pulse is an independent football fan platform. Not affiliated with FIFA, national teams, broadcasters or tournament organizers.
+- `NEXT_PUBLIC_USE_MOCK_DATA=false`
+- No demo match cards visible
+- No fake fan counts visible
+- No gradient placeholder team cards visible
+- Fixtures, times, venues and match IDs come from real APIs
+- Visible logos, badges and jerseys have verified rights
+- Missing data pages show empty states, not invented data
+- Sitemap includes only useful pages with real content
+- Admin panel shows unresolved data and rights warnings
 
-Do not use official FIFA logos, official World Cup logos, protected team crests, official broadcast graphics or copyrighted match footage. The included visuals are abstract, custom and fan-media oriented. Watchalong pages are commentary/reaction only and explicitly do not show match footage or official broadcast audio.
+## Legal Safety
+
+Sports Pulse Arena is an independent sports fan platform. It is not affiliated with FIFA, ICC, NHL, UEFA, national teams, clubs, leagues, broadcasters or tournament organizers.
+
+Do not use official FIFA, ICC, NHL, UEFA, Olympics, club, league or federation logos unless licensed. Do not use official broadcast graphics, copyrighted match footage or official broadcast audio. Real jersey/product images must come from licensed merchandise APIs, affiliate feeds or verified manual uploads.

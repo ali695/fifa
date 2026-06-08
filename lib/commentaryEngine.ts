@@ -1,10 +1,18 @@
-import type { Match } from "./mockData";
 import type { MatchEvent } from "./matchEngine";
 
 export type CommentaryMode = "event-only" | "60s" | "30s" | "manual" | "hybrid";
-export type VoiceStyle = "Deep English Host" | "Stadium Hype" | "Calm Analyst";
+export type VoiceStyle = "Deep English Host" | "Stadium Hype" | "Calm Analyst" | "Cricket Radio" | "Hockey Arena";
 
-export function generateCommentaryLine(match: Match, event?: MatchEvent, voice: VoiceStyle = "Stadium Hype") {
+export type CommentaryMatch = {
+  home: string;
+  away: string;
+  homeScore: number;
+  awayScore: number;
+  status: string;
+  hype: string;
+};
+
+export function generateCommentaryLine(match: CommentaryMatch, event?: MatchEvent, voice: VoiceStyle = "Stadium Hype") {
   if (!event) {
     return `${voice}: ${match.home} ${match.homeScore}, ${match.away} ${match.awayScore}. ${match.hype}`;
   }

@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/admin"],
     },
-    sitemap: "https://worldcuppulse.example.com/sitemap.xml",
+    sitemap: "https://sportspulsearena.example.com/sitemap.xml",
   };
 }

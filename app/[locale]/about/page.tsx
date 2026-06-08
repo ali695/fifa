@@ -1,2 +1,2 @@
 import { InfoPage } from "@/components/layout/InfoPage";
-export default function AboutPage() { return <InfoPage title="About World Cup Pulse" kicker="Independent fan media" body="World Cup Pulse is a premium football fan platform for live scores, original matchday stories, multilingual SEO pages, fan tools, watchalongs and OBS-ready overlay experiences." />; }
+export default function AboutPage() { return <InfoPage title="About Sports Pulse Arena" kicker="Independent fan media" body="Sports Pulse Arena is a premium multi-sport fan platform for live scores, original matchday stories, multilingual SEO pages, fan tools, watchalongs and OBS-ready overlay experiences across football, cricket, hockey and more." />; }

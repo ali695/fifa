@@ -6,7 +6,6 @@ export type Team = {
   short: string;
   region: string;
   colors: [string, string];
-  fanCount: string;
   story: string;
 };
 
@@ -35,18 +34,20 @@ export type Article = {
   body: string[];
 };
 
-export const teams: Team[] = [
-  { slug: "usa", name: "United States", short: "USA", region: "North America", colors: ["#1b4fff", "#ff315a"], fanCount: "4.8M", story: "Home soil, young stars and a crowd ready to turn every night into a statement." },
-  { slug: "england", name: "England", short: "ENG", region: "Europe", colors: ["#ffffff", "#d82035"], fanCount: "6.1M", story: "A nation with history on its shoulders and a generation chasing the missing final touch." },
-  { slug: "brazil", name: "Brazil", short: "BRA", region: "South America", colors: ["#f5c542", "#32ff8f"], fanCount: "9.5M", story: "Rhythm, pressure and that unmistakable feeling that magic is never far away." },
-  { slug: "france", name: "France", short: "FRA", region: "Europe", colors: ["#2f80ff", "#ffffff"], fanCount: "7.2M", story: "Power, elegance and tournament muscle from a squad built for decisive nights." },
-  { slug: "germany", name: "Germany", short: "GER", region: "Europe", colors: ["#ffffff", "#10131f"], fanCount: "5.9M", story: "Reset energy, ruthless habits and a football culture that never accepts silence." },
-  { slug: "argentina", name: "Argentina", short: "ARG", region: "South America", colors: ["#74c7ff", "#ffffff"], fanCount: "8.4M", story: "Emotion everywhere, songs everywhere, and belief that travels louder than any drum." },
-  { slug: "spain", name: "Spain", short: "ESP", region: "Europe", colors: ["#ff315a", "#f5c542"], fanCount: "5.1M", story: "Control, technique and a new wave trying to make possession feel dangerous again." },
-  { slug: "japan", name: "Japan", short: "JPN", region: "Asia", colors: ["#ffffff", "#2f80ff"], fanCount: "3.7M", story: "Speed, discipline and the calm confidence of a team nobody wants to chase." },
+const mockMode = process.env.NEXT_PUBLIC_USE_MOCK_DATA === "true";
+
+const developmentTeams: Team[] = [
+  { slug: "usa", name: "United States", short: "USA", region: "North America", colors: ["#1b4fff", "#ff315a"], story: "Development-only profile used while provider team data is being configured." },
+  { slug: "england", name: "England", short: "ENG", region: "Europe", colors: ["#ffffff", "#d82035"], story: "Development-only profile used while provider team data is being configured." },
+  { slug: "brazil", name: "Brazil", short: "BRA", region: "South America", colors: ["#f5c542", "#32ff8f"], story: "Development-only profile used while provider team data is being configured." },
+  { slug: "france", name: "France", short: "FRA", region: "Europe", colors: ["#2f80ff", "#ffffff"], story: "Development-only profile used while provider team data is being configured." },
+  { slug: "germany", name: "Germany", short: "GER", region: "Europe", colors: ["#ffffff", "#10131f"], story: "Development-only profile used while provider team data is being configured." },
+  { slug: "argentina", name: "Argentina", short: "ARG", region: "South America", colors: ["#74c7ff", "#ffffff"], story: "Development-only profile used while provider team data is being configured." },
+  { slug: "spain", name: "Spain", short: "ESP", region: "Europe", colors: ["#ff315a", "#f5c542"], story: "Development-only profile used while provider team data is being configured." },
+  { slug: "japan", name: "Japan", short: "JPN", region: "Asia", colors: ["#ffffff", "#2f80ff"], story: "Development-only profile used while provider team data is being configured." },
 ];
 
-export const matches: Match[] = [
+const developmentMatches: Match[] = [
   {
     id: "usa-eng-2026",
     home: "United States",
@@ -98,6 +99,9 @@ export const matches: Match[] = [
     hype: "A five-goal classic that already feels like it belongs in tournament folklore.",
   },
 ];
+
+export const teams: Team[] = mockMode ? developmentTeams : [];
+export const matches: Match[] = mockMode ? developmentMatches : [];
 
 export const standings = [
   {
@@ -185,5 +189,5 @@ export function findTeam(nameOrSlug: string) {
 }
 
 export function findMatch(id: string) {
-  return matches.find((match) => match.id === id) ?? matches[0];
+  return matches.find((match) => match.id === id);
 }

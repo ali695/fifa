@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { Mail, Megaphone, Radio, ShieldCheck } from "lucide-react";
-import { getTranslations } from "next-intl/server";
 import { localeProfiles, locales, type Locale } from "@/lib/locales";
 import { localizedPath } from "@/lib/content";
 
 const links = [
   ["Live Scores", "/live-scores"],
-  ["Fixtures", "/fixtures"],
-  ["Groups", "/groups"],
-  ["Teams", "/teams"],
+  ["Football", "/football"],
+  ["Cricket", "/cricket"],
+  ["Hockey", "/hockey"],
+  ["All Sports", "/sports"],
   ["News", "/news"],
   ["Tools", "/tools"],
   ["Watchalong", "/watchalong"],
@@ -19,7 +19,6 @@ const links = [
 ] as const;
 
 export async function SiteFooter({ locale }: { locale: Locale }) {
-  const t = await getTranslations({ locale });
   const profile = localeProfiles[locale];
 
   return (
@@ -31,13 +30,13 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
               <span className="h-4 w-4 rounded-full bg-[#32FF8F]" />
             </span>
             <div>
-              <p className="text-lg font-black uppercase tracking-[0.18em]">World Cup Pulse</p>
+              <p className="text-lg font-black uppercase tracking-[0.18em]">Sports Pulse Arena</p>
               <p className="text-sm text-[#8E96A8]">{profile.footerLine}</p>
             </div>
           </div>
           <p className="mt-5 max-w-xl text-sm leading-6 text-[#D9DEE8]">
-            {t("footer.disclaimer")} Fan-first live scores, original editorial, watchalong tools,
-            sponsor-ready placements and API-ready match data architecture.
+            Sports Pulse Arena is an independent sports fan platform. It is not affiliated with FIFA, ICC, NHL, UEFA, national teams, clubs, leagues, broadcasters or tournament organizers. Fan-first live scores, original editorial, watchalong tools,
+            sponsor-ready placements and API-ready multi-sport data architecture.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <span className="inline-flex items-center gap-2 rounded-full border border-white/10 px-3 py-2 text-xs text-[#D9DEE8]">

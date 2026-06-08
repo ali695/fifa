@@ -5,6 +5,11 @@ import { motion } from "framer-motion";
 import { Download, Share2 } from "lucide-react";
 import { teams } from "@/lib/mockData";
 
+const fallbackTeams = [
+  { slug: "fan-xi", name: "Fan XI", colors: ["#32FF8F", "#2F80FF"] as [string, string] },
+  { slug: "arena-club", name: "Arena Club", colors: ["#F5C542", "#FF315A"] as [string, string] },
+];
+
 const styles = {
   Captain: "You lift the room before the first whistle.",
   Striker: "You smell the chance before the keeper moves.",
@@ -16,12 +21,13 @@ const styles = {
 
 export function JerseyGenerator({ preselectedTeam }: { preselectedTeam?: string }) {
   const [name, setName] = useState("ALI");
-  const [teamSlug, setTeamSlug] = useState(preselectedTeam ?? teams[0].slug);
+  const options = teams.length ? teams : fallbackTeams;
+  const [teamSlug, setTeamSlug] = useState(preselectedTeam ?? options[0].slug);
   const [number, setNumber] = useState(10);
   const [style, setStyle] = useState<keyof typeof styles>("Playmaker");
   const [slogan, setSlogan] = useState("One match can change everything.");
 
-  const team = useMemo(() => teams.find((item) => item.slug === teamSlug) ?? teams[0], [teamSlug]);
+  const team = useMemo(() => options.find((item) => item.slug === teamSlug) ?? options[0], [options, teamSlug]);
 
   return (
     <div className="grid gap-6 lg:grid-cols-[.85fr_1.15fr]">
@@ -30,7 +36,7 @@ export function JerseyGenerator({ preselectedTeam }: { preselectedTeam?: string 
           <Field label="Fan name"><input value={name} onChange={(event) => setName(event.target.value.toUpperCase().slice(0, 14))} className="Input" /></Field>
           <Field label="Favorite team/country">
             <select value={teamSlug} onChange={(event) => setTeamSlug(event.target.value)} className="Input">
-              {teams.map((item) => <option key={item.slug} value={item.slug}>{item.name}</option>)}
+              {options.map((item) => <option key={item.slug} value={item.slug}>{item.name}</option>)}
             </select>
           </Field>
           <Field label="Jersey number"><input type="number" min={0} max={99} value={number} onChange={(event) => setNumber(Number(event.target.value))} className="Input" /></Field>
@@ -45,7 +51,7 @@ export function JerseyGenerator({ preselectedTeam }: { preselectedTeam?: string 
 
       <motion.div key={`${name}-${teamSlug}-${number}-${style}`} initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} className="glass overflow-hidden rounded-lg">
         <div className="p-6" style={{ background: `radial-gradient(circle at 50% 0%, ${team.colors[0]}55, transparent 36%), linear-gradient(135deg, ${team.colors[0]}33, ${team.colors[1]}33)` }}>
-          <p className="text-sm font-black uppercase tracking-[0.22em] text-[#32FF8F]">Your World Cup Jersey</p>
+          <p className="text-sm font-black uppercase tracking-[0.22em] text-[#32FF8F]">Your Sports Pulse Jersey - fan concept</p>
           <div className="mx-auto mt-6 max-w-md rounded-t-[48px] border border-white/20 bg-[#05070D]/76 p-10 text-center shadow-2xl">
             <div className="mx-auto h-9 w-24 rounded-b-full border-x border-b border-white/20" />
             <p className="mt-8 text-5xl font-black tracking-wide text-white">{name || "FAN"}</p>

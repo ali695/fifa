@@ -36,7 +36,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
         <aside className="glass h-fit rounded-lg p-5"><h2 className="font-black text-white">Table of contents</h2>{article.body.map((_, index) => <a key={index} href={`#section-${index}`} className="mt-3 block text-sm text-[#D9DEE8]">Section {index + 1}</a>)}</aside>
         <div className="prose prose-invert max-w-3xl prose-p:text-[#D9DEE8] prose-p:leading-8">
           {article.body.map((paragraph, index) => <p id={`section-${index}`} key={paragraph}>{paragraph}</p>)}
-          <div className="not-prose mt-8 glass rounded-lg p-6"><h2 className="text-xl font-black text-white">Author</h2><p className="mt-2 text-[#D9DEE8]">{article.author} writes original fan-first World Cup stories for World Cup Pulse.</p></div>
+          <div className="not-prose mt-8 glass rounded-lg p-6"><h2 className="text-xl font-black text-white">Author</h2><p className="mt-2 text-[#D9DEE8]">{article.author} writes original fan-first sports stories for Sports Pulse Arena.</p></div>
         </div>
       </section>
       <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8"><h2 className="text-3xl font-black text-white">Related articles</h2><div className="mt-5 grid gap-4 lg:grid-cols-3">{related.map((item) => <ArticleCard key={item.slug} article={item} locale={locale} />)}</div></section>

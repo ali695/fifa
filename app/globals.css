@@ -91,6 +91,15 @@ a {
   }
 }
 
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 .goal-pulse {
   animation: pulseGlow 1.4s ease-in-out infinite;
 }

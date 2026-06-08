@@ -40,8 +40,8 @@ export const pageCopy = {
 
 export const faqs = [
   {
-    q: "Is World Cup Pulse affiliated with FIFA or broadcasters?",
-    a: "No. World Cup Pulse is an independent football fan and media platform, not affiliated with FIFA, national teams, broadcasters or tournament organizers.",
+    q: "Is Sports Pulse Arena affiliated with sports bodies or broadcasters?",
+    a: "No. Sports Pulse Arena is an independent sports fan platform. It is not affiliated with FIFA, ICC, NHL, UEFA, national teams, clubs, leagues, broadcasters or tournament organizers.",
   },
   {
     q: "Where does live match data come from?",

@@ -1,11 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
-import { fetchFootballApi } from "@/lib/apiFootball";
-import { findMatch } from "@/lib/mockData";
+import { getSportMatch } from "@/lib/sports";
 
 export const revalidate = 15;
 
 export async function GET(request: NextRequest) {
   const matchId = request.nextUrl.searchParams.get("matchId") ?? "usa-eng-2026";
-  const apiData = await fetchFootballApi("/fixtures", { id: matchId });
-  return NextResponse.json({ source: apiData ? "api-football" : "mock", match: findMatch(matchId), apiData });
+  const data = await getSportMatch("football", matchId);
+  return NextResponse.json({ mode: data.mode, match: data.items[0] ?? null, message: data.message, warnings: data.warnings });
 }

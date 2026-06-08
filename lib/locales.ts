@@ -84,9 +84,9 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     },
     categories: sharedCategories,
     seo: {
-      homeTitle: "World Cup Pulse | Live Scores, Fan Tools and World Cup 2026 Watchalongs",
+      homeTitle: "Sports Pulse Arena | Live Scores, Fan Tools and World Cup 2026 Watchalongs",
       homeDescription:
-        "Independent World Cup 2026 fan platform with live scores, fixtures, news, predictions, jersey tools, watchalongs and multilingual SEO coverage.",
+        "Independent sports fan platform with live scores, fixtures, news, predictions, jersey tools, watchalongs and multilingual SEO coverage.",
     },
   },
   "en-gb": {
@@ -109,7 +109,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     },
     categories: ["Match Previews", "Player Stories", "Fan Culture", "Predictions", "Tactical Notes", "World Cup History", "Viral Moments"],
     seo: {
-      homeTitle: "World Cup Pulse UK | Live Scores, Fixtures and Fan Watchalongs",
+      homeTitle: "Sports Pulse Arena UK | Live Scores, Fixtures and Fan Watchalongs",
       homeDescription:
         "Premium independent World Cup 2026 fan coverage for UK supporters: scores, fixtures, groups, news, predictions, tools and watchalongs.",
     },
@@ -129,7 +129,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Live-Ergebnisse öffnen", jersey: "Fan-Trikot erstellen", news: "Spieltagsstorys lesen", watchalong: "Watchalong beitreten" },
     categories: ["Spielvorschauen", "Spielerstorys", "Fankultur", "Prognosen", "Taktik", "WM-Geschichte", "Virale Momente"],
     seo: {
-      homeTitle: "World Cup Pulse Deutschland | WM 2026 Live-Ergebnisse und Fan-Tools",
+      homeTitle: "Sports Pulse Arena Deutschland | WM 2026 Live-Ergebnisse und Fan-Tools",
       homeDescription: "Unabhängige WM-2026-Fanplattform mit Live-Ergebnissen, Spielplan, News, Prognosen, Tools und Watchalongs.",
     },
   },
@@ -147,7 +147,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Ouvrir les scores", jersey: "Créer ton maillot fan", news: "Lire les histoires du jour", watchalong: "Rejoindre le watchalong" },
     categories: ["Avant-matchs", "Portraits", "Culture supporters", "Pronostics", "Tactique", "Histoire de la Coupe", "Moments viraux"],
     seo: {
-      homeTitle: "World Cup Pulse France | Scores en direct, outils fans et watchalongs",
+      homeTitle: "Sports Pulse Arena France | Scores en direct, outils fans et watchalongs",
       homeDescription: "Plateforme fan indépendante pour la Coupe du monde 2026 avec scores, calendrier, actualités, pronostics, outils et watchalongs.",
     },
   },
@@ -165,7 +165,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Abrir marcadores", jersey: "Crear tu camiseta fan", news: "Leer historias del partido", watchalong: "Unirse al watchalong" },
     categories: ["Previas", "Historias de jugadores", "Cultura fan", "Predicciones", "Táctica", "Historia mundialista", "Momentos virales"],
     seo: {
-      homeTitle: "World Cup Pulse España | Marcadores Mundial 2026 y herramientas para fans",
+      homeTitle: "Sports Pulse Arena España | Marcadores Mundial 2026 y herramientas para fans",
       homeDescription: "Plataforma fan independiente del Mundial 2026 con marcadores, calendario, noticias, predicciones, herramientas y watchalongs.",
     },
   },
@@ -183,7 +183,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Apri risultati live", jersey: "Crea la tua maglia fan", news: "Leggi le storie di giornata", watchalong: "Entra nel watchalong" },
     categories: ["Anteprime", "Storie dei giocatori", "Cultura tifosi", "Pronostici", "Tattica", "Storia Mondiale", "Momenti virali"],
     seo: {
-      homeTitle: "World Cup Pulse Italia | Risultati Mondiale 2026, news e fan tools",
+      homeTitle: "Sports Pulse Arena Italia | Risultati Mondiale 2026, news e fan tools",
       homeDescription: "Piattaforma fan indipendente per il Mondiale 2026 con risultati live, calendario, notizie, pronostici, strumenti e watchalong.",
     },
   },
@@ -200,7 +200,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Abrir resultados", jersey: "Criar camisola de adepto", news: "Ler histórias do jogo", watchalong: "Entrar no watchalong" },
     categories: ["Antevisões", "Histórias de jogadores", "Cultura adepta", "Previsões", "Tática", "História do Mundial", "Momentos virais"],
     seo: {
-      homeTitle: "World Cup Pulse Portugal | Resultados Mundial 2026 e ferramentas de adeptos",
+      homeTitle: "Sports Pulse Arena Portugal | Resultados Mundial 2026 e ferramentas de adeptos",
       homeDescription: "Plataforma independente para adeptos do Mundial 2026 com resultados, calendário, notícias, previsões, ferramentas e watchalongs.",
     },
   },
@@ -217,7 +217,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Open livescores", jersey: "Maak je fanshirt", news: "Lees wedstrijddagverhalen", watchalong: "Doe mee met de watchalong" },
     categories: ["Voorbeschouwingen", "Spelersverhalen", "Fancultuur", "Voorspellingen", "Tactiek", "WK-historie", "Virale momenten"],
     seo: {
-      homeTitle: "World Cup Pulse Nederland | WK 2026 livescores en fan tools",
+      homeTitle: "Sports Pulse Arena Nederland | WK 2026 livescores en fan tools",
       homeDescription: "Onafhankelijk WK 2026 fanplatform met livescores, schema, nieuws, voorspellingen, tools en watchalongs.",
     },
   },
@@ -234,7 +234,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Otwórz wyniki live", jersey: "Stwórz koszulkę kibica", news: "Czytaj historie meczowe", watchalong: "Dołącz do watchalongu" },
     categories: ["Zapowiedzi", "Historie piłkarzy", "Kultura kibiców", "Typy", "Taktyka", "Historia MŚ", "Viralowe momenty"],
     seo: {
-      homeTitle: "World Cup Pulse Polska | Wyniki MŚ 2026 na żywo i narzędzia kibica",
+      homeTitle: "Sports Pulse Arena Polska | Wyniki MŚ 2026 na żywo i narzędzia kibica",
       homeDescription: "Niezależna platforma kibiców MŚ 2026 z wynikami, terminarzem, newsami, typami, narzędziami i watchalongami.",
     },
   },
@@ -251,7 +251,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Canlı skorları aç", jersey: "Taraftar formanı oluştur", news: "Maç hikayelerini oku", watchalong: "Watchalong’a katıl" },
     categories: ["Maç Önü", "Oyuncu Hikayeleri", "Taraftar Kültürü", "Tahminler", "Taktik", "Dünya Kupası Tarihi", "Viral Anlar"],
     seo: {
-      homeTitle: "World Cup Pulse Türkiye | Dünya Kupası 2026 canlı skor ve taraftar araçları",
+      homeTitle: "Sports Pulse Arena Türkiye | Dünya Kupası 2026 canlı skor ve taraftar araçları",
       homeDescription: "Dünya Kupası 2026 için bağımsız taraftar platformu: canlı skor, fikstür, haber, tahmin, araçlar ve watchalong.",
     },
   },
@@ -268,7 +268,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Öppna livescore", jersey: "Skapa din fantröja", news: "Läs matchdagsstories", watchalong: "Gå med i watchalong" },
     categories: ["Förhandsartiklar", "Spelarhistorier", "Fankultur", "Tips", "Taktik", "VM-historia", "Virala ögonblick"],
     seo: {
-      homeTitle: "World Cup Pulse Sverige | VM 2026 livescore och fanverktyg",
+      homeTitle: "Sports Pulse Arena Sverige | VM 2026 livescore och fanverktyg",
       homeDescription: "Oberoende fanplattform för VM 2026 med livescore, spelschema, nyheter, tips, verktyg och watchalongs.",
     },
   },
@@ -285,7 +285,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Åbn livescores", jersey: "Lav din fantrøje", news: "Læs kampdagsstories", watchalong: "Deltag i watchalong" },
     categories: ["Optakter", "Spillerhistorier", "Fankultur", "Forudsigelser", "Taktik", "VM-historie", "Virale øjeblikke"],
     seo: {
-      homeTitle: "World Cup Pulse Danmark | VM 2026 livescores og fanværktøjer",
+      homeTitle: "Sports Pulse Arena Danmark | VM 2026 livescores og fanværktøjer",
       homeDescription: "Uafhængig fanplatform til VM 2026 med livescores, kampprogram, nyheder, forudsigelser, værktøjer og watchalongs.",
     },
   },
@@ -302,7 +302,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Avaa live-tulokset", jersey: "Luo fanipaitasi", news: "Lue ottelutarinat", watchalong: "Liity watchalongiin" },
     categories: ["Ennakot", "Pelaajatarinat", "Fanikulttuuri", "Ennusteet", "Taktiikka", "MM-historia", "Viraalihetket"],
     seo: {
-      homeTitle: "World Cup Pulse Suomi | MM 2026 live-tulokset ja fanityökalut",
+      homeTitle: "Sports Pulse Arena Suomi | MM 2026 live-tulokset ja fanityökalut",
       homeDescription: "Riippumaton MM 2026 fanialusta live-tuloksilla, otteluohjelmalla, uutisilla, ennusteilla, työkaluilla ja watchalongeilla.",
     },
   },
@@ -319,7 +319,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Åpne livescore", jersey: "Lag fantrøya di", news: "Les kampdagshistorier", watchalong: "Bli med på watchalong" },
     categories: ["Forhåndssaker", "Spillerhistorier", "Fankultur", "Spådommer", "Taktikk", "VM-historie", "Virale øyeblikk"],
     seo: {
-      homeTitle: "World Cup Pulse Norge | VM 2026 livescore og fanverktøy",
+      homeTitle: "Sports Pulse Arena Norge | VM 2026 livescore og fanverktøy",
       homeDescription: "Uavhengig fanplattform for VM 2026 med livescore, terminliste, nyheter, spådommer, verktøy og watchalongs.",
     },
   },
@@ -336,7 +336,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Otevřít živé výsledky", jersey: "Vytvořit fan dres", news: "Číst zápasové příběhy", watchalong: "Připojit se k watchalongu" },
     categories: ["Preview", "Příběhy hráčů", "Fan kultura", "Tipy", "Taktika", "Historie MS", "Virální momenty"],
     seo: {
-      homeTitle: "World Cup Pulse Česko | MS 2026 živé výsledky a fan nástroje",
+      homeTitle: "Sports Pulse Arena Česko | MS 2026 živé výsledky a fan nástroje",
       homeDescription: "Nezávislá fanouškovská platforma pro MS 2026 s výsledky, programem, novinkami, tipy, nástroji a watchalongy.",
     },
   },
@@ -353,7 +353,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Élő eredmények", jersey: "Készíts fanmezt", news: "Meccsnapi sztorik", watchalong: "Csatlakozás a watchalonghoz" },
     categories: ["Előzetesek", "Játékossztorik", "Szurkolói kultúra", "Tippek", "Taktika", "Vb-történelem", "Virális pillanatok"],
     seo: {
-      homeTitle: "World Cup Pulse Magyarország | Vb 2026 élő eredmények és fan eszközök",
+      homeTitle: "Sports Pulse Arena Magyarország | Vb 2026 élő eredmények és fan eszközök",
       homeDescription: "Független vb 2026 szurkolói platform élő eredményekkel, menetrenddel, hírekkel, tippekkel, eszközökkel és watchalongokkal.",
     },
   },
@@ -370,7 +370,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Deschide scorurile live", jersey: "Creează tricoul fan", news: "Citește povești de meci", watchalong: "Intră în watchalong" },
     categories: ["Avancronici", "Povești de jucători", "Cultură fan", "Predicții", "Tactică", "Istoria Mondialului", "Momente virale"],
     seo: {
-      homeTitle: "World Cup Pulse România | Scoruri CM 2026 și unelte pentru fani",
+      homeTitle: "Sports Pulse Arena România | Scoruri CM 2026 și unelte pentru fani",
       homeDescription: "Platformă independentă pentru fanii CM 2026 cu scoruri, program, știri, predicții, unelte și watchalonguri.",
     },
   },
@@ -387,7 +387,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Отвори резултати", jersey: "Създай фен фланелка", news: "Чети мачови истории", watchalong: "Влез в watchalong" },
     categories: ["Превюта", "Истории за играчи", "Фен култура", "Прогнози", "Тактика", "История на Мондиала", "Вирусни моменти"],
     seo: {
-      homeTitle: "World Cup Pulse България | Световно 2026 резултати и фен инструменти",
+      homeTitle: "Sports Pulse Arena България | Световно 2026 резултати и фен инструменти",
       homeDescription: "Независима фен платформа за Световното 2026 с резултати, програма, новини, прогнози, инструменти и watchalong.",
     },
   },
@@ -404,7 +404,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Άνοιγμα live σκορ", jersey: "Φτιάξε φανέλα fan", news: "Διάβασε ιστορίες αγώνα", watchalong: "Μπες στο watchalong" },
     categories: ["Προαναγγελίες", "Ιστορίες παικτών", "Κουλτούρα φιλάθλων", "Προβλέψεις", "Τακτική", "Ιστορία Μουντιάλ", "Viral στιγμές"],
     seo: {
-      homeTitle: "World Cup Pulse Ελλάδα | Μουντιάλ 2026 live σκορ και εργαλεία fan",
+      homeTitle: "Sports Pulse Arena Ελλάδα | Μουντιάλ 2026 live σκορ και εργαλεία fan",
       homeDescription: "Ανεξάρτητη fan πλατφόρμα για το Μουντιάλ 2026 με live σκορ, πρόγραμμα, νέα, προβλέψεις, εργαλεία και watchalongs.",
     },
   },
@@ -421,7 +421,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Otvori rezultate uživo", jersey: "Izradi navijački dres", news: "Čitaj priče utakmice", watchalong: "Pridruži se watchalongu" },
     categories: ["Najave", "Priče igrača", "Navijačka kultura", "Prognoze", "Taktika", "Povijest SP-a", "Viralni trenuci"],
     seo: {
-      homeTitle: "World Cup Pulse Hrvatska | SP 2026 rezultati uživo i navijački alati",
+      homeTitle: "Sports Pulse Arena Hrvatska | SP 2026 rezultati uživo i navijački alati",
       homeDescription: "Neovisna navijačka platforma za SP 2026 s rezultatima, rasporedom, vijestima, prognozama, alatima i watchalongom.",
     },
   },
@@ -438,7 +438,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Otvoriť živé výsledky", jersey: "Vytvoriť fan dres", news: "Čítať zápasové príbehy", watchalong: "Pridať sa k watchalongu" },
     categories: ["Preview", "Príbehy hráčov", "Fan kultúra", "Tipy", "Taktika", "História MS", "Virálne momenty"],
     seo: {
-      homeTitle: "World Cup Pulse Slovensko | MS 2026 živé výsledky a fan nástroje",
+      homeTitle: "Sports Pulse Arena Slovensko | MS 2026 živé výsledky a fan nástroje",
       homeDescription: "Nezávislá fanúšikovská platforma MS 2026 s výsledkami, programom, novinkami, tipmi, nástrojmi a watchalongmi.",
     },
   },
@@ -455,7 +455,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Odpri rezultate v živo", jersey: "Ustvari navijaški dres", news: "Beri tekmovalne zgodbe", watchalong: "Pridruži se watchalongu" },
     categories: ["Napovedi tekem", "Zgodbe igralcev", "Navijaška kultura", "Napovedi", "Taktika", "Zgodovina SP", "Viralni trenutki"],
     seo: {
-      homeTitle: "World Cup Pulse Slovenija | SP 2026 rezultati in navijaška orodja",
+      homeTitle: "Sports Pulse Arena Slovenija | SP 2026 rezultati in navijaška orodja",
       homeDescription: "Neodvisna navijaška platforma za SP 2026 z rezultati, razporedom, novicami, napovedmi, orodji in watchalongi.",
     },
   },
@@ -472,7 +472,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Atidaryti rezultatus", jersey: "Sukurti fanų marškinėlius", news: "Skaityti rungtynių istorijas", watchalong: "Prisijungti prie watchalong" },
     categories: ["Anonsai", "Žaidėjų istorijos", "Fanų kultūra", "Prognozės", "Taktika", "PČ istorija", "Virusiniai momentai"],
     seo: {
-      homeTitle: "World Cup Pulse Lietuva | PČ 2026 rezultatai ir fanų įrankiai",
+      homeTitle: "Sports Pulse Arena Lietuva | PČ 2026 rezultatai ir fanų įrankiai",
       homeDescription: "Nepriklausoma PČ 2026 fanų platforma su rezultatais, tvarkaraščiu, naujienomis, prognozėmis, įrankiais ir watchalong.",
     },
   },
@@ -489,7 +489,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Atvērt rezultātus", jersey: "Izveidot fana kreklu", news: "Lasīt spēļu stāstus", watchalong: "Pievienoties watchalong" },
     categories: ["Priekšskatījumi", "Spēlētāju stāsti", "Fanu kultūra", "Prognozes", "Taktika", "PK vēsture", "Vīrusu mirkļi"],
     seo: {
-      homeTitle: "World Cup Pulse Latvija | PK 2026 rezultāti un fanu rīki",
+      homeTitle: "Sports Pulse Arena Latvija | PK 2026 rezultāti un fanu rīki",
       homeDescription: "Neatkarīga PK 2026 fanu platforma ar rezultātiem, kalendāru, jaunumiem, prognozēm, rīkiem un watchalong.",
     },
   },
@@ -506,7 +506,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Ava live-tulemused", jersey: "Loo fännisärk", news: "Loe mängupäeva lugusid", watchalong: "Liitu watchalongiga" },
     categories: ["Eelvaated", "Mängijalood", "Fännikultuur", "Ennustused", "Taktika", "MM-ajalugu", "Viraalsed hetked"],
     seo: {
-      homeTitle: "World Cup Pulse Eesti | MM 2026 live-tulemused ja fännitööriistad",
+      homeTitle: "Sports Pulse Arena Eesti | MM 2026 live-tulemused ja fännitööriistad",
       homeDescription: "Sõltumatu MM 2026 fänniplatvorm tulemuste, ajakava, uudiste, ennustuste, tööriistade ja watchalongidega.",
     },
   },
@@ -523,7 +523,7 @@ export const localeProfiles: Record<Locale, LocaleProfile> = {
     ctas: { live: "Відкрити результати", jersey: "Створити фан-футболку", news: "Читати матчеві історії", watchalong: "Приєднатися до watchalong" },
     categories: ["Прев’ю матчів", "Історії гравців", "Фан-культура", "Прогнози", "Тактика", "Історія ЧС", "Вірусні моменти"],
     seo: {
-      homeTitle: "World Cup Pulse Україна | ЧС 2026 результати наживо та фан-інструменти",
+      homeTitle: "Sports Pulse Arena Україна | ЧС 2026 результати наживо та фан-інструменти",
       homeDescription: "Незалежна фан-платформа ЧС 2026 з результатами, календарем, новинами, прогнозами, інструментами та watchalong.",
     },
   },

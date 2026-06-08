@@ -5,18 +5,19 @@ import { motion } from "framer-motion";
 import { matches } from "@/lib/mockData";
 
 export function MatchPredictor() {
-  const [matchId, setMatchId] = useState(matches[0].id);
-  const [winner, setWinner] = useState(matches[0].home);
+  const options = useMemo(() => matches.length ? matches : [{ id: "manual", home: "Team A", away: "Team B" }], []);
+  const [matchId, setMatchId] = useState(options[0].id);
+  const [winner, setWinner] = useState(options[0].home);
   const [score, setScore] = useState("2-1");
   const [scorer, setScorer] = useState("First big-game forward");
   const [confidence, setConfidence] = useState(72);
-  const match = useMemo(() => matches.find((item) => item.id === matchId) ?? matches[0], [matchId]);
+  const match = useMemo(() => options.find((item) => item.id === matchId) ?? options[0], [matchId, options]);
 
   return (
     <div className="grid gap-6 lg:grid-cols-[.85fr_1.15fr]">
       <div className="glass rounded-lg p-6">
         <div className="grid gap-4">
-          <label className="grid gap-2 text-sm font-bold text-[#D9DEE8]">Select match<select className="Input" value={matchId} onChange={(event) => setMatchId(event.target.value)}>{matches.map((item) => <option key={item.id} value={item.id}>{item.home} vs {item.away}</option>)}</select></label>
+          <label className="grid gap-2 text-sm font-bold text-[#D9DEE8]">Select match<select className="Input" value={matchId} onChange={(event) => setMatchId(event.target.value)}>{options.map((item) => <option key={item.id} value={item.id}>{item.home} vs {item.away}</option>)}</select></label>
           <label className="grid gap-2 text-sm font-bold text-[#D9DEE8]">Winner<select className="Input" value={winner} onChange={(event) => setWinner(event.target.value)}><option>{match.home}</option><option>{match.away}</option><option>Draw</option></select></label>
           <label className="grid gap-2 text-sm font-bold text-[#D9DEE8]">Score prediction<input className="Input" value={score} onChange={(event) => setScore(event.target.value)} /></label>
           <label className="grid gap-2 text-sm font-bold text-[#D9DEE8]">First scorer<input className="Input" value={scorer} onChange={(event) => setScorer(event.target.value)} /></label>

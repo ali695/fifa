@@ -34,10 +34,10 @@ export async function generateMetadata({
   if (!profile) return {};
 
   return {
-    metadataBase: new URL("https://worldcuppulse.example.com"),
+    metadataBase: new URL("https://sportspulsearena.example.com"),
     title: {
       default: profile.seo.homeTitle,
-      template: `%s | World Cup Pulse`,
+      template: `%s | Sports Pulse Arena`,
     },
     description: profile.seo.homeDescription,
     alternates: {
@@ -51,7 +51,7 @@ export async function generateMetadata({
       title: profile.seo.homeTitle,
       description: profile.seo.homeDescription,
       url: `/${locale}`,
-      siteName: "World Cup Pulse",
+      siteName: "Sports Pulse Arena",
       type: "website",
       locale: locale.replace("-", "_"),
     },

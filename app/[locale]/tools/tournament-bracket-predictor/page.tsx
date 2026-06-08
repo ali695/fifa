@@ -1,0 +1,3 @@
+import { PageHero } from "@/components/layout/PageHero";
+import { SimpleToolShell } from "@/components/tools/SimpleToolShell";
+export default function BracketPredictorPage() { return <><PageHero kicker="Bracket tool" title="Tournament Bracket Predictor"><p>Create a fan bracket once real tournament fixtures are available from the provider.</p></PageHero><section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8"><SimpleToolShell title="Bracket Prediction" kicker="Fan bracket" fields={["Tournament", "Winner", "Finalist", "Dark Horse"]} resultLabel="Bracket share card placeholder." /></section></>; }

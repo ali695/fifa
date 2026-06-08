@@ -2,13 +2,62 @@ import type { MetadataRoute } from "next";
 import { articles, matches, teams } from "@/lib/mockData";
 import { locales } from "@/lib/locales";
 
-const baseUrl = "https://worldcuppulse.example.com";
-const staticPaths = ["", "/live-scores", "/fixtures", "/groups", "/teams", "/news", "/tools", "/tools/jersey-name-generator", "/tools/match-predictor", "/tools/matchday-poster-generator", "/watchalong", "/about", "/contact", "/advertise", "/privacy", "/terms", "/disclaimer"];
+const baseUrl = "https://sportspulsearena.example.com";
+const staticPaths = [
+  "",
+  "/live-scores",
+  "/sports",
+  "/football",
+  "/football/world-cup-2026",
+  "/football/live-scores",
+  "/football/fixtures",
+  "/football/teams",
+  "/cricket",
+  "/cricket/live-scores",
+  "/cricket/fixtures",
+  "/cricket/series",
+  "/cricket/teams",
+  "/hockey",
+  "/hockey/live-scores",
+  "/hockey/teams",
+  "/basketball",
+  "/tennis",
+  "/formula-1",
+  "/boxing-ufc",
+  "/rugby",
+  "/american-football",
+  "/olympics",
+  "/news",
+  "/news/football",
+  "/news/cricket",
+  "/news/hockey",
+  "/news/basketball",
+  "/news/tennis",
+  "/tools",
+  "/tools/fan-jersey-name-generator",
+  "/tools/cricket-kit-name-generator",
+  "/tools/hockey-jersey-name-generator",
+  "/tools/match-predictor",
+  "/tools/score-predictor",
+  "/tools/group-table-calculator",
+  "/tools/tournament-bracket-predictor",
+  "/tools/fan-poster-generator",
+  "/tools/fan-chant-generator",
+  "/tools/sports-trivia-quiz",
+  "/watchalong",
+  "/about",
+  "/contact",
+  "/advertise",
+  "/newsletter",
+  "/privacy",
+  "/terms",
+  "/disclaimer",
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const dynamicPaths = [
-    ...teams.map((team) => `/teams/${team.slug}`),
-    ...matches.map((match) => `/matches/${match.id}`),
+    ...teams.map((team) => `/football/teams/${team.slug}`),
+    ...matches.map((match) => `/football/matches/${match.id}`),
     ...articles.map((article) => `/news/${article.slug}`),
   ];
 

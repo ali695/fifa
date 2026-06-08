@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { articles } from "./mockData";
 import { localeProfiles, locales, type Locale } from "./locales";
 
-const baseUrl = "https://worldcuppulse.example.com";
+const baseUrl = "https://sportspulsearena.example.com";
 
 export function pageMetadata(locale: Locale, path: string, title: string, description: string): Metadata {
   const languages = Object.fromEntries([
@@ -22,7 +22,7 @@ export function pageMetadata(locale: Locale, path: string, title: string, descri
       title,
       description,
       url: `/${locale}${path}`,
-      siteName: "World Cup Pulse",
+      siteName: "Sports Pulse Arena",
       type: "website",
       locale: locale.replace("-", "_"),
     },
@@ -45,7 +45,7 @@ export function articleSchema(locale: Locale, slug: string) {
     author: { "@type": "Person", name: article.author },
     datePublished: article.date,
     mainEntityOfPage: `${baseUrl}/${locale}/news/${slug}`,
-    publisher: { "@type": "Organization", name: "World Cup Pulse" },
+    publisher: { "@type": "Organization", name: "Sports Pulse Arena" },
   };
 }
 
@@ -54,9 +54,9 @@ export function organizationSchema(locale: Locale) {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "World Cup Pulse",
+    name: "Sports Pulse Arena",
     url: `${baseUrl}/${locale}`,
-    slogan: "Live scores, fan hype, matchday stories and World Cup energy in every language.",
+    slogan: "Live scores, matchday stories, fan tools and global sports energy in every language.",
     description: profile.seo.homeDescription,
     sameAs: ["https://www.youtube.com/", "https://x.com/"],
   };

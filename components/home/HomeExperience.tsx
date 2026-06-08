@@ -146,7 +146,7 @@ export function HomeExperience({ locale }: { locale: Locale }) {
               <button key={team.slug} className="glass focus-ring rounded-lg p-4 text-left transition hover:-translate-y-1">
                 <span className="inline-flex h-7 w-7 rounded-full" style={{ background: `linear-gradient(135deg, ${team.colors[0]}, ${team.colors[1]})` }} />
                 <p className="mt-3 font-black text-white">{team.name}</p>
-                <p className="mono text-sm text-[#32FF8F]">{team.fanCount} backing</p>
+                <p className="mono text-sm text-[#32FF8F]">Fan poll placeholder</p>
               </button>
             ))}
           </div>
